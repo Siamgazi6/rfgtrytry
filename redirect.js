@@ -1,1 +1,1 @@
-window.location.replace("https://example.com");
+window.location.replace("https://search.app/?link=https://tinyurl.com/mr3bwn78");
